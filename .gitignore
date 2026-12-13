@@ -10,7 +10,6 @@ htmlcov/
 
 # Env & secrets
 .env
-.env.example
 
 # Data (samples are committed, everything else is not)
 data/raw/*
