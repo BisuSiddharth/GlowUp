@@ -1,0 +1,11 @@
+country_code,country_name,region,sub_region
+US,United States,Americas,Northern America
+CA,Canada,Americas,Northern America
+BR,Brazil,Americas,South America
+GB,United Kingdom,Europe,Northern Europe
+DE,Germany,Europe,Western Europe
+FR,France,Europe,Western Europe
+IN,India,Asia,Southern Asia
+JP,Japan,Asia,Eastern Asia
+SG,Singapore,Asia,South-eastern Asia
+AU,Australia,Oceania,Australia and New Zealand
